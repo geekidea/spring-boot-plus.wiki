@@ -3,7 +3,7 @@
 ## 安装lombok插件
 
 #### ！！！请先确保Eclipse已安装lombok插件！！！
-### [下载lombok](https://www.projectlombok.org/downloads/lombok.jar)
+### 👉 [下载lombok](https://www.projectlombok.org/downloads/lombok.jar)
 ### 运行lombok进行安装
 - 例如lombok下载到：C:\Users\Admin\Downloads
 - Win + R 打开命令行
@@ -81,14 +81,14 @@ java -jar lombok.jar
 - docs：swagger接口界面
 
 ### 访问Spring Boot Admin
-> [http://localhost:8888](http://localhost:8888/docs)
+> 👉 [http://localhost:8888](http://localhost:8888/docs)
 
 - spring-boot-plus主界面，Spring Boot Admin
 
 ![Spring Boot Admin](https://imgconvert.csdnimg.cn/aHR0cHM6Ly9nZWVraWRlYS5vc3MtY24tY2hlbmdkdS5hbGl5dW5jcy5jb20vc3ByaW5nLWJvb3QtcGx1cy9pbWcvc3ByaW5nYm9vdGFkbWluL3NwcmluZ2Jvb3RhZG1pbi1ob21lLnBuZw)
 
 ### 访问Swagger
-> [http://localhost:8888/swagger-ui.html](http://localhost:8888/swagger-ui.html)
+> 👉 [http://localhost:8888/swagger-ui.html](http://localhost:8888/swagger-ui.html)
 
 - Swagger界面
 
