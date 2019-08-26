@@ -1,4 +1,4 @@
-### Home
+### [Home](https://github.com/geekidea/spring-boot-plus/wiki)
 #### [Quick Start(一)](https://github.com/geekidea/spring-boot-plus/wiki/Quick-Start(%E4%B8%80))
 #### [IDEA导入(二)](https://github.com/geekidea/spring-boot-plus/wiki/IDEA%E5%AF%BC%E5%85%A5(%E4%BA%8C))
 #### [Eclipse导入(三)](https://github.com/geekidea/spring-boot-plus/wiki/Eclipse%E5%AF%BC%E5%85%A5(%E4%B8%89))
