@@ -10,6 +10,9 @@
 ## Purpose
 > Everyone can develop projects independently, quickly and efficiently！
 
+## Communication
+- FAQ: [faq](https://github.com/geekidea/spring-boot-plus/wiki/FAQ(%E5%8D%81%E4%BA%8C))
+- Submit an issue: [submit an issue](https://github.com/geekidea/spring-boot-plus/issues/new)
 
 ## License
 spring-boot-plus is under the Apache 2.0 license. See the [LICENSE](https://github.com/geekidea/spring-boot-plus/blob/master/LICENSE) file for details.
