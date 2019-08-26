@@ -3,10 +3,6 @@
 ## 1. clone项目到本地
 
 ```shell script
-git clone git@github.com:geekidea/spring-boot-plus.git
-```
-Or
-```shell script
 git clone https://github.com/geekidea/spring-boot-plus.git
 ```
 
